@@ -14,3 +14,6 @@ $2/5名, 2026-12-20 06:35 CST截止. main.mjs保首条+id升序, 本地对拍通
 - [ ] Attach real transcripts (non-empty) from the submission session
 - [ ] Program writes dossier.json to MAKEFUN_OUTPUT_DIR/output (code packs)
 - [ ] Stop at Phantom signature page; user approves only. Any entry fee = stop.
+
+[![make.fun](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+
